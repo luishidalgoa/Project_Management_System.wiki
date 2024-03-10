@@ -8,4 +8,4 @@ Introducción a la documentación para el desarrollador de Atmira_FTC
 ¿En qué consiste?
 Atmira_FTC Sistema Gestion Proyectos es un proyecto enfocado a la productividad, organización bien estructurada del trabajo y control de presupuestos y tiempos durante el desarrollo de Software.
 
-Los objetivo
+## Usabilidad
