@@ -1,5 +1,3 @@
-# Relased
-
 # Nota de Versiones: Versión 2.0
 
 ¡Estamos emocionados de presentar la versión 2.0 de nuestra aplicación de gestión de proyectos estilo Trello!
